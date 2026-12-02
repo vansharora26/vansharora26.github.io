@@ -1,0 +1,10 @@
+# earlier drafts
+*.bak
+.DS_Store
+# downloaded but unused Honda banners (contain ad copy)
+assets/real/qc1-motor.jpg
+assets/real/qc1-banner.jpg
+assets/real/qc1-future.jpg
+assets/real/ae-future.jpg
+assets/real/ae-motor.jpg
+assets/real/ae-banner.jpg
